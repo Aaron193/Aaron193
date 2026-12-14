@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Aaron
 
-I'm a Computer Science & Engineering student at the University of Connecticut, concentrating in cybersecurity and minoring in both mathematics and analytics. I previously interned at IBM HashiCorp, working on [Vault](https://developer.hashicorp.com/vault).
+I'm a Computer Science & Engineering student at the University of Connecticut, concentrating in cybersecurity and minoring in both mathematics and analytics. I previously interned at IBM HashiCorp, where I worked with the [Vault](https://developer.hashicorp.com/vault) team.
 
 **Portfolio:** https://aaron193.github.io/portfolio/
 
